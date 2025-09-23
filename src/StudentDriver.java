@@ -8,23 +8,25 @@ public class StudentDriver {
         Student student2 = new Student("Alice");
         Student student3 = new Student("Bob", 32, "Grey");
 
-//        Assign values
-//        student1.age = 20;
+
+
+//        Modify hair color
+        student1.setHairColor("pink");
+        student2.setHairColor("pink");
+        student3.setHairColor("pink");
+
+        student3.haveBirthday();
+
+//        Access information
+        System.out.println(student2.getName());
+        System.out.println(student2.getAge());
+        System.out.println(student3.getName());
+        System.out.println(student3.getAge());
+
+
 
 //        Access values
-        System.out.println("Name: " + student1.name);
-        System.out.println("Age: " + student1.age);
-        System.out.println("Hair Color: "+ student1.hairColor);
-
-//        Access values of second student
-        System.out.println("Name: " + student2.name);
-        System.out.println("Age: " + student2.age);
-        System.out.println("Hair Color: "+ student2.hairColor);
-
-//        Access the values of the third student
-        System.out.println("Name: " + student3.name);
-        System.out.println("Age: " + student3.age);
-        System.out.println("Hair Color: "+ student3.hairColor);
+//        System.out.println(student1);
 
     }
 }
