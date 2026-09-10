@@ -25,7 +25,7 @@ public class Student {
     }
 
 //    Used for printing
-    public String tpString() {
+    public String toString() {
 
         String display = "Name: " + name;
         display += " - Age: " + getAge();
